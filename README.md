@@ -1,5 +1,7 @@
 # material-design-3-skill
 
+![material-design-3-skill](docs/images/banner.svg)
+
 An agent skill for building Material Design 3 interfaces from primitives in any stack. The skill contains no ready components and no screen templates. It defines color roles, scales, component anatomy, state rules, and an audit procedure. The interface is derived for the toolkit used by the target project.
 
 Status: beta.
