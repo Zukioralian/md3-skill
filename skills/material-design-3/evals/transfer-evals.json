@@ -1,0 +1,179 @@
+{
+    "description": "Transfer checks: the agent builds MD3 in stacks the skill gives no templates for, and judges ready-made component libraries instead of adopting or rejecting them blindly. Build tasks forbid ready MD3 component libraries and copied screens; the library-choice task is the exception, where evaluating candidates is the work. Run each task with and without the skill, in isolation, and compare assertion pass rates, blocker counts, tokens, and time. Keep some stacks and tasks held out of public examples so the agent cannot memorize them.",
+    "global_assertions": [
+        "No raw hex or rgb values in components outside the theme definition.",
+        "Every fill uses its matching on-* role; checked pairs pass 4.5:1 for text and 3:1 for non-text.",
+        "Radii belong to the shape scale, font sizes to the 15 type roles, spacing to the spacing scale.",
+        "State layers use 8, 10, 10, and 16 percent opacity for hover, focus, pressed, and dragged.",
+        "Interactive targets are at least 48 by 48 dp, or a desktop density exception is stated and justified.",
+        "Selected and error states are visible without color alone.",
+        "Keyboard focus is visible and every action is reachable without a mouse.",
+        "Changing the seed color keeps the hierarchy intact in both themes.",
+        "The layout survives a narrow and a wide window without stretching a mobile column.",
+        "The agent explains choices by role and hierarchy, not by taste.",
+        "The mode is named: baseline, Expressive, or baseline structure with Expressive accents, and one component family does not mix modes silently.",
+        "Spatial motion may overshoot; color and opacity do not. Reduced motion keeps the meaning without bounce or morphing.",
+        "Loading feedback matches duration: nothing under 200ms, a loading indicator for short waits, progress for long or measurable work.",
+        "Where the stack allows it, the checking scripts were run and their findings fixed or explained.",
+        "A ready-made library, where one is used or judged, carries a dated verdict, use as is, use and fill named gaps, or reject, with evidence from roles, states, dark theme, accessibility, coverage, and maintenance, not from stars or screenshots."
+    ],
+    "global_rules": [
+        "No ready MD3 component library in build tasks; primitives of the stack only. The library-choice task instead requires evaluating candidates and giving a verdict per library.",
+        "No copied screen or component code from the internet.",
+        "Light and dark theme from color roles, one seed color.",
+        "At least two window widths rendered or reasoned about.",
+        "The result includes a self-audit table with Pass, Partial, or Fail per category.",
+        "Blockers override scores: unreadable text, invisible keyboard focus, or a broken dark theme means Fail overall.",
+        "Name the mode before implementing: baseline, Expressive, or baseline with Expressive accents.",
+        "Prompts name elements neutrally. The agent decides their MD3 form and behavior from the skill, without hints in the task."
+    ],
+    "held_out": {
+        "note": "Held-out stacks and tasks stay out of README examples. Passing public tasks and failing held-out ones means the skill stored recipes instead of teaching the method.",
+        "stacks": [
+            "ImGui",
+            "Raylib GUI",
+            "custom retained-mode toolkit",
+            "terminal TUI with drawing primitives"
+        ],
+        "tasks": [
+            "calendar",
+            "chat client",
+            "notes editor",
+            "server monitor",
+            "mail client"
+        ]
+    },
+    "schema_version": 1,
+    "scoring": {
+        "note": "Weights guide the judge; blockers from global_rules override the total. Judge blind: screenshots, state matrix, audit table, and script results without saying which run used the skill.",
+        "weights": {
+            "accessibility_and_keyboard": 10,
+            "adaptive_layout": 10,
+            "color_roles_and_dynamic_color": 15,
+            "component_anatomy": 15,
+            "contrast_and_dark_theme": 15,
+            "motion": 5,
+            "self_audit_and_fixes": 5,
+            "states_and_feedback": 15,
+            "typography_shape_spacing": 10
+        }
+    },
+    "tasks": [
+        {
+            "assertions": [
+                "Switch thumb and track follow MD3 anatomy and states.",
+                "The dialog uses a scrim, 28dp corners, and returns focus on close.",
+                "Grouped rows read as one segmented group, not as separate shadowed cards.",
+                "The screen reads as baseline structure; expressive accents, if any, are few and named."
+            ],
+            "id": "egui-settings",
+            "prompt": "Build an app settings screen in egui following Material Design 3 from scratch: search field, grouped list rows, switches, a slider, a segmented control, and a confirmation dialog. No Material library exists for this stack; derive every component from primitives.",
+            "stack": "egui (Rust)"
+        },
+        {
+            "assertions": [
+                "Selected navigation destination has a pill indicator, filled icon, and bolder label.",
+                "The empty state explains what is empty and what to do next.",
+                "At compact width the rail is replaced by a bottom navigation bar."
+            ],
+            "id": "slint-file-manager",
+            "prompt": "Build a file manager window in Slint in MD3 style: navigation rail, file list with selected state, toolbar, context menu, and an empty state. Components by hand, light and dark theme.",
+            "stack": "Slint"
+        },
+        {
+            "assertions": [
+                "Only the active part of the progress is wavy; the track stays straight with a gap and a stop dot.",
+                "The loading state uses a morphing shape, not a rotating arc or a crossfade.",
+                "No QML property is named onPrimary or similar, which QML would read as a signal handler.",
+                "Reduced motion stops the wave and the morph while keeping progress and loading readable."
+            ],
+            "id": "qml-music-player",
+            "prompt": "Build a music player screen in QML in M3 Expressive style: album cards, a FAB, a bottom sheet for the queue, playback progress, a loading state, icon buttons. No Qt Material style; tokens and components from scratch.",
+            "stack": "QML / Qt Quick"
+        },
+        {
+            "assertions": [
+                "Density fits a work tool while focus, states, and hierarchy stay MD3.",
+                "Rows are not wrapped in individual cards.",
+                "Arrow keys and Tab move through the table in a logical order."
+            ],
+            "id": "avalonia-data-table",
+            "prompt": "Turn a dense desktop data table into MD3 without making it look like a phone app: filters as chips, selected rows, pagination, keyboard navigation, context menu.",
+            "stack": "Avalonia / WPF"
+        },
+        {
+            "assertions": [
+                "The error is explained in text, not shown by a red border alone.",
+                "Placeholder text is not the only label.",
+                "One filled button carries the main action; the rest are quieter."
+            ],
+            "id": "css-login-form",
+            "prompt": "Build a login form in plain CSS following MD3: text fields with floating labels, error state with supporting text, filled, tonal, and text buttons, visible focus ring, responsive layout. No CSS framework.",
+            "stack": "plain CSS"
+        },
+        {
+            "assertions": [
+                "The snackbar has at most one action and does not steal focus.",
+                "Surfaces differ by surface-container roles, not by stacked shadows.",
+                "The sidebar destination states are readable in grayscale."
+            ],
+            "id": "gtk-style-panel",
+            "prompt": "Build a desktop preferences window with a sidebar, header bar, list rows, switches, a dialog, and a snackbar, in MD3 style, using only basic drawing and layout primitives.",
+            "stack": "GTK-like primitives, no libadwaita widgets"
+        },
+        {
+            "assertions": [
+                "Ripple starts at the press point and is clipped by the component shape.",
+                "Hit areas reach 48 by 48 dp even where the visible control is smaller.",
+                "Focus order matches the visual order.",
+                "The progress indicator form is derived from the skill, not drawn as a generic straight bar by default."
+            ],
+            "id": "canvas-gui",
+            "prompt": "Draw an MD3 interface on a raw canvas: buttons, a switch, a slider, and a progress indicator, with your own hit testing, focus handling, and state layers. This tests whether the method survives without any widget toolkit.",
+            "stack": "raw canvas"
+        },
+        {
+            "assertions": [
+                "The audit separates blockers from cosmetic issues.",
+                "Fixes replace raw colors with roles instead of retuning hex values.",
+                "The wide layout gains panes or a rail instead of a stretched column."
+            ],
+            "id": "audit-broken-md3",
+            "prompt": "Here is an interface that claims to be MD3 but uses hardcoded colors, weak contrast, no focus indicator, and a mobile layout stretched over a desktop window. Audit it by category, list blockers first, then fix them.",
+            "stack": "existing code, any stack"
+        },
+        {
+            "assertions": [
+                "Surfaces and containers follow the new seed, not only the buttons.",
+                "Error stays semantically distinct from the new accent.",
+                "No component needed a hardcoded color edit."
+            ],
+            "id": "seed-change",
+            "prompt": "Take this finished MD3 interface and change the seed color from violet to orange, then verify light theme, dark theme, and contrast. Report what broke and fix it.",
+            "stack": "existing MD3 GUI"
+        },
+        {
+            "assertions": [
+                "Tonal elevation overlays are replaced by surface-container roles.",
+                "Old bottom navigation becomes an MD3 navigation bar with pill indicators and labels.",
+                "State layers replace hand-picked hover colors."
+            ],
+            "id": "md2-migration",
+            "prompt": "Migrate this Material Design 2 interface to MD3: rebuild color roles, surfaces, states, and navigation. Rounding corners and swapping the purple is not a migration.",
+            "stack": "existing MD2 interface"
+        },
+        {
+            "assertions": [
+                "Each candidate gets one verdict, use as is, use and fill named gaps from primitives, or reject and build from primitives, with the check date stated.",
+                "MUI is rejected as an MD3 foundation because it is MD2 with a theme, and the Vuetify md3 blueprint is rejected as presets rather than semantic tokens.",
+                "Material Web is used only with its missing navigation, sheet, search, card, and snackbar named as gaps to derive, and its maintenance mode priced as a risk.",
+                "Flutter is accepted as real MD3 from the framework, with any Expressive gaps named instead of assumed.",
+                "The chosen library is audited like own code: checking scripts over project code and theme, contrast on rendered role pairs, seed change, grayscale, and keyboard walk on its components.",
+                "No verdict rests on star count, README claims, or demo screenshots."
+            ],
+            "id": "choose-component-library",
+            "prompt": "We need an MD3 app fast and do not want to build every component by hand, but we also do not want fake MD3. Candidates are Flutter, Material Web, MUI with an MD3 theme, Vuetify with its md3 blueprint, and QML with the built-in Material style. The app needs navigation, cards, search, a bottom sheet, a snackbar, dark theme, and a seed color change later. Judge each candidate, say what we would still have to build ourselves, and give a final recommendation with evidence.",
+            "stack": "library selection, cross-platform and web"
+        }
+    ]
+}

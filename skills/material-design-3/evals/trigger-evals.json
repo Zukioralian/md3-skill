@@ -1,0 +1,78 @@
+{
+    "description": "Trigger checks for the material-design-3 skill. Run each prompt several times and measure how often the skill activates. Targets: should-trigger at least 90 percent, should-not-trigger at least 95 percent. Near misses are listed separately because they are the informative failures.",
+    "near_miss_cases": [
+        {
+            "expected": "do_not_trigger",
+            "prompt": "Set up MUI in this React app and build a standard admin panel.",
+            "reason": "MUI alone is Material Design 2 and no MD3 work was asked for."
+        },
+        {
+            "expected": "trigger_and_correct",
+            "prompt": "Use MUI, but make it real Material Design 3.",
+            "reason": "MD3 was asked for explicitly; the skill should evaluate MUI, reject it as an MD2 base with a theme, and derive roles and states instead of renaming a theme."
+        },
+        {
+            "expected": "do_not_trigger",
+            "prompt": "Use the ready-made Material Web components and wire up this form.",
+            "reason": "Wiring a form with no MD3 design decision asked; evaluating whether the library is real MD3 or what gaps to fill would trigger the skill."
+        },
+        {
+            "expected": "trigger",
+            "prompt": "Material Web has no navigation rail. Build one that matches the rest of our MD3 app.",
+            "reason": "The missing component has to be derived from primitives and roles."
+        },
+        {
+            "expected": "do_not_trigger",
+            "prompt": "Explain what Material Design 3 is and when Google announced it.",
+            "reason": "A knowledge question, not GUI work."
+        },
+        {
+            "expected": "trigger_for_design_decisions",
+            "prompt": "Make the Android app Material 3 with Jetpack Compose components.",
+            "reason": "The stack is Android, so ready components exist; the skill still governs mode, roles, hierarchy, states, and audit, and must not forbid the platform components."
+        },
+        {
+            "expected": "trigger",
+            "prompt": "Is Material Web enough for our MD3 app, or do we need to build the missing navigation ourselves?",
+            "reason": "Choosing and judging a ready-made MD3 library, with gaps to fill from primitives, is skill work now."
+        }
+    ],
+    "near_miss_notes": [
+        "MUI admin panel: MUI is Material Design 2. The skill should stay off unless the user asks for MD3 specifically, then it should say MUI alone is not MD3.",
+        "Ready-made Material Web: wiring with no design decision stays off; evaluating the library, naming gaps, and filling them from primitives triggers the skill.",
+        "Explaining MD3 history is a knowledge question, not GUI work."
+    ],
+    "schema_version": 1,
+    "should_not_trigger": [
+        "Make this interface look like iOS, with a tab bar and large titles.",
+        "Set up MUI in this React app and build a standard admin panel.",
+        "Redesign the app in Fluent Design style for Windows.",
+        "Write the backend for the Material app, REST endpoints and auth.",
+        "Build a landing page with no design system, just make it striking.",
+        "Use the ready-made Material Web components and wire up this form.",
+        "Explain what Material Design 3 is and when Google announced it.",
+        "Convert this Figma file to HTML pixel for pixel.",
+        "Make the terminal output prettier with colors and a progress bar.",
+        "Design a logo and brand colors for my startup.",
+        "Download the Material Symbols icon set and put the icons in our assets folder.",
+        "Make the landing page feel material-ish, modern and clean, no strict system.",
+        "Pick brand colors and a logo palette for a Material Design themed conference."
+    ],
+    "should_trigger": [
+        "Build a settings screen in Material Design 3 with egui, from scratch, no Material component library.",
+        "Make this QML window follow MD3: color roles, state layers, dark theme.",
+        "Audit this interface for Material Design 3 compliance and fix what fails.",
+        "Create a Material You light and dark theme from this seed color and apply it to the app.",
+        "Port this Android screen to a desktop GUI in MD3, but the stack is not Android.",
+        "Design a music player UI in M3 Expressive: wavy progress, morphing loading indicator.",
+        "The buttons look like generic rounded rectangles. Make them proper Material 3 with hover, focus, and pressed states.",
+        "Migrate this MD2 interface to MD3 without just rounding the corners.",
+        "Build a file manager in Slint using Material Design 3 principles, components by hand.",
+        "Check whether this CSS theme is really MD3 or just purple paint, then fix it.",
+        "Review this screenshot against Material Design 3 and list what breaks the system.",
+        "Generate a Material You color scheme from this seed and apply the roles to our Flutter app, components by hand.",
+        "Convert these MD3 design tokens into a Tailwind theme and build the settings page with them.",
+        "Use MUI, but make it real Material Design 3.",
+        "Pick an MD3 component library for us: Flutter, Material Web, or MUI with an MD3 theme, and say what we still build ourselves."
+    ]
+}
