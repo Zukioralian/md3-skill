@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <defs><linearGradient id="title-gradient" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#d4d4d4"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient></defs>
   <rect width="1200" height="430" rx="38" fill="#0b0b0b"/>
 
   <!-- left: name, description, stats -->
-  <text x="72" y="140" font-family="Noto Sans, sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="#ffffff">md3-skill</text>
-  <text x="76" y="196" font-family="Noto Sans, sans-serif" font-size="28" fill="#bdbdbd">Material Design 3 interfaces</text>
-  <text x="76" y="234" font-family="Noto Sans, sans-serif" font-size="28" fill="#bdbdbd">from primitives, in any stack.</text>
+  <text x="72" y="152" font-family="Noto Sans, sans-serif" font-size="88" font-weight="800" letter-spacing="-2" fill="url(#title-gradient)">md3-skill</text>
+  <text x="76" y="206" font-family="Noto Sans, sans-serif" font-size="30" fill="#bdbdbd">MD3 interfaces from primitives, any stack.</text>
 
   <g font-family="Noto Sans, sans-serif">
-    <text x="76" y="330" font-size="46" font-weight="800" fill="#ffffff">12</text>
-    <text x="76" y="362" font-size="19" fill="#9a9a9a">reference files</text>
-    <text x="300" y="330" font-size="46" font-weight="800" fill="#ffffff">3</text>
-    <text x="300" y="362" font-size="19" fill="#9a9a9a">audit scripts</text>
-    <text x="500" y="330" font-size="46" font-weight="800" fill="#ffffff">beta</text>
-    <text x="500" y="362" font-size="19" fill="#9a9a9a">status</text>
+    <text x="76" y="318" font-size="46" font-weight="800" fill="#ffffff">12</text>
+    <text x="76" y="350" font-size="19" fill="#9a9a9a">references</text>
+    <text x="252" y="318" font-size="46" font-weight="800" fill="#ffffff">3</text>
+    <text x="252" y="350" font-size="19" fill="#9a9a9a">audit scripts</text>
+    <text x="452" y="318" font-size="46" font-weight="800" fill="#ffffff">v0.1.0</text>
+    <text x="452" y="350" font-size="19" fill="#9a9a9a">version</text>
   </g>
 
   <!-- right: data card -->
@@ -23,13 +23,13 @@
     <rect x="788" y="220" width="312" height="62" rx="4" fill="#141414"/>
     <path d="M792 284 h304 a4 4 0 0 1 4 4 v38 a24 24 0 0 1-24 24 h-264 a24 24 0 0 1-24-24 v-38 a4 4 0 0 1 4-4 z" fill="#141414"/>
 
-    <text x="816" y="128" font-weight="700" fill="#a8a8a8">Status</text>
-    <text x="1072" y="128" text-anchor="end" fill="#8a8a8a">beta</text>
-    <text x="816" y="194" font-weight="700" fill="#a8a8a8">Modes</text>
-    <text x="1072" y="194" text-anchor="end" fill="#8a8a8a">2</text>
-    <text x="816" y="258" font-weight="700" fill="#a8a8a8">Seed color</text>
-    <text x="1072" y="258" text-anchor="end" fill="#8a8a8a">light + dark</text>
-    <text x="816" y="322" font-weight="700" fill="#a8a8a8">Audit</text>
-    <text x="1072" y="322" text-anchor="end" fill="#8a8a8a">pass / partial / fail</text>
+    <text x="816" y="128" font-weight="700" fill="#d4d4d4">Color</text>
+    <text x="1072" y="128" text-anchor="end" fill="#8a8a8a">roles, one seed</text>
+    <text x="816" y="194" font-weight="700" fill="#d4d4d4">Motion</text>
+    <text x="1072" y="194" text-anchor="end" fill="#8a8a8a">spring, morph</text>
+    <text x="816" y="258" font-weight="700" fill="#d4d4d4">States</text>
+    <text x="1072" y="258" text-anchor="end" fill="#8a8a8a">ripple, focus</text>
+    <text x="816" y="322" font-weight="700" fill="#d4d4d4">Audit</text>
+    <text x="1072" y="322" text-anchor="end" fill="#8a8a8a">pass · partial · fail</text>
   </g>
 </svg>
