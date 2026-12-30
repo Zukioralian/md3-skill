@@ -21,7 +21,7 @@
 npx skills add Zukioralian/material-design-3-skill --skill material-design-3
 ```
 
-Ручная установка: скопировать `skills/material-design-3/` в каталог скиллов используемого агента. Путь `.agents/skills/material-design-3/` подходит большинству агентов, omp в том числе.
+Ручная установка: скопировать `skills/material-design-3/` в каталог скиллов используемого агента. Путь `.agents/skills/material-design-3/` подходит большинству агентов.
 
 ## Источники
 
