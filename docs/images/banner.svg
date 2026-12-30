@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title description">
+  <title id="title">material-design-3-skill</title>
+  <desc id="description">Banner with wordmark on the left and a Material Design 3 interface card on the right.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d1826"/><stop offset="1" stop-color="#2b2238"/>
+    </linearGradient>
+    <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6750a4"/><stop offset="1" stop-color="#4f378b"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f1ff"/><stop offset="1" stop-color="#d0bcff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#d0bcff" stop-opacity=".2"/><stop offset="1" stop-color="#d0bcff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="1200" height="430" rx="38" fill="url(#field)"/>
+  <circle cx="930" cy="215" r="270" fill="url(#glow)"><animate attributeName="opacity" values=".65;1;.65" dur="9s" repeatCount="indefinite"/></circle>
+  <circle cx="80" cy="380" r="100" fill="#6750a4" opacity=".16" filter="url(#soft)"><animate attributeName="opacity" values=".1;.2;.1" dur="11s" repeatCount="indefinite"/></circle>
+  <g transform="translate(64 62)" fill="none" stroke-linecap="round">
+    <circle r="44" stroke="#6750a4" stroke-width="1.5" stroke-dasharray="3 9" opacity=".6"/>
+    <ellipse rx="46" ry="16" stroke="#a98bfa" stroke-width="1.8" opacity=".65" transform="rotate(-24)"/>
+    <ellipse rx="46" ry="16" stroke="#a98bfa" stroke-width="1.5" opacity=".4" transform="rotate(40)"/>
+    <rect x="-20" y="-20" width="40" height="40" rx="14" fill="url(#icon)" stroke="#d0bcff" stroke-width="2"/>
+    <circle r="9" fill="#eaddff"/>
+    <circle r="3.5" fill="#4f378b"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="64" y="148" font-size="13" font-weight="700" letter-spacing="3.4" fill="#a98bfa">AGENT SKILL</text>
+    <text x="58" y="208" font-size="56" font-weight="770" letter-spacing="-2.2" fill="url(#violet)">material-design-3</text>
+    <text x="58" y="266" font-size="56" font-weight="770" letter-spacing="-2.2" fill="url(#violet)">skill</text>
+    <text x="64" y="304" font-size="19" fill="#d0bcff" opacity=".88">Material Design 3 for AI agents,</text>
+    <text x="64" y="330" font-size="19" fill="#d0bcff" opacity=".88">derived from primitives in any stack.</text>
+  </g>
+  <g transform="translate(64 352)">
+    <rect width="560" height="46" rx="23" fill="#30263d" stroke="#51416f" stroke-width="1.5"/>
+    <text x="26" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14.5" fill="#eaddff"><tspan fill="#a98bfa">$</tspan> npx skills add Zukioralian/material-design-3-skill</text>
+  </g>
+  <g>
+    <rect x="712" y="52" width="424" height="326" rx="28" fill="#211b2b" stroke="#51416f" stroke-width="1.5"/>
+    <rect x="740" y="80" width="150" height="34" rx="17" fill="#4f378b"/>
+    <text x="762" y="102" font-family="system-ui, sans-serif" font-size="15" font-weight="650" fill="#eaddff">Expressive</text>
+    <path d="M1075.7,97.0 L1075.5,98.0 L1075.1,99.0 L1074.4,100.0 L1073.6,100.9 L1072.6,101.7 L1071.6,102.4 L1070.7,103.1 L1069.9,103.8 L1069.2,104.5 L1068.8,105.3 L1068.7,106.2 L1068.7,107.1 L1068.8,108.1 L1069.1,109.3 L1069.4,110.5 L1069.6,111.7 L1069.7,113.0 L1069.6,114.2 L1069.3,115.2 L1068.8,116.1 L1068.0,116.8 L1067.0,117.3 L1065.9,117.6 L1064.6,117.7 L1063.4,117.7 L1062.1,117.6 L1060.9,117.6 L1059.9,117.6 L1058.9,117.7 L1058.2,118.0 L1057.5,118.6 L1056.9,119.3 L1056.3,120.2 L1055.8,121.3 L1055.2,122.4 L1054.6,123.5 L1053.9,124.5 L1053.1,125.3 L1052.1,125.9 L1051.2,126.2 L1050.1,126.3 L1049.1,126.0 L1048.0,125.5 L1047.0,124.8 L1046.0,124.0 L1045.1,123.1 L1044.2,122.4 L1043.4,121.7 L1042.6,121.2 L1041.8,120.9 L1040.9,120.9 L1040.0,121.1 L1039.0,121.4 L1037.9,121.9 L1036.8,122.4 L1035.6,122.8 L1034.4,123.1 L1033.2,123.2 L1032.1,123.1 L1031.2,122.7 L1030.3,122.1 L1029.7,121.2 L1029.2,120.1 L1028.9,118.9 L1028.6,117.7 L1028.5,116.4 L1028.3,115.3 L1028.1,114.2 L1027.8,113.3 L1027.4,112.6 L1026.7,112.0 L1025.9,111.6 L1024.9,111.2 L1023.8,110.9 L1022.6,110.5 L1021.4,110.1 L1020.3,109.5 L1019.3,108.9 L1018.6,108.1 L1018.1,107.2 L1017.9,106.1 L1017.9,105.0 L1018.3,103.9 L1018.8,102.8 L1019.4,101.7 L1020.1,100.6 L1020.7,99.7 L1021.2,98.7 L1021.6,97.9 L1021.7,97.0 L1021.6,96.1 L1021.2,95.3 L1020.7,94.3 L1020.1,93.4 L1019.4,92.3 L1018.8,91.2 L1018.3,90.1 L1017.9,89.0 L1017.9,87.9 L1018.1,86.8 L1018.6,85.9 L1019.3,85.1 L1020.3,84.5 L1021.4,83.9 L1022.6,83.5 L1023.8,83.1 L1024.9,82.8 L1025.9,82.4 L1026.7,82.0 L1027.4,81.4 L1027.8,80.7 L1028.1,79.8 L1028.3,78.7 L1028.5,77.6 L1028.6,76.3 L1028.9,75.1 L1029.2,73.9 L1029.7,72.8 L1030.3,71.9 L1031.2,71.3 L1032.1,70.9 L1033.2,70.8 L1034.4,70.9 L1035.6,71.2 L1036.8,71.6 L1037.9,72.1 L1039.0,72.6 L1040.0,72.9 L1040.9,73.1 L1041.8,73.1 L1042.6,72.8 L1043.4,72.3 L1044.2,71.6 L1045.1,70.9 L1046.0,70.0 L1047.0,69.2 L1048.0,68.5 L1049.1,68.0 L1050.1,67.7 L1051.2,67.8 L1052.1,68.1 L1053.1,68.7 L1053.9,69.5 L1054.6,70.5 L1055.2,71.6 L1055.8,72.7 L1056.3,73.8 L1056.9,74.7 L1057.5,75.4 L1058.2,76.0 L1058.9,76.3 L1059.9,76.4 L1060.9,76.4 L1062.1,76.4 L1063.4,76.3 L1064.6,76.3 L1065.9,76.4 L1067.0,76.7 L1068.0,77.2 L1068.8,77.9 L1069.3,78.8 L1069.6,79.8 L1069.7,81.0 L1069.6,82.3 L1069.4,83.5 L1069.1,84.7 L1068.8,85.9 L1068.7,86.9 L1068.7,87.8 L1068.8,88.7 L1069.2,89.5 L1069.9,90.2 L1070.7,90.9 L1071.6,91.6 L1072.6,92.3 L1073.6,93.1 L1074.4,94.0 L1075.1,95.0 L1075.5,96.0 L1075.7,97.0 Z" fill="#d0bcff"/>
+    <rect x="740" y="138" width="368" height="52" rx="24" fill="#30263d"/>
+    <circle cx="772" cy="164" r="13" fill="#6750a4"/>
+    <rect x="798" y="154" width="150" height="9" rx="4.5" fill="#eaddff" opacity=".9"/>
+    <rect x="798" y="170" width="96" height="8" rx="4" fill="#d0bcff" opacity=".55"/>
+    <rect x="740" y="192" width="368" height="52" rx="6" fill="#30263d"/>
+    <circle cx="772" cy="218" r="13" fill="#6750a4"/>
+    <rect x="798" y="208" width="120" height="9" rx="4.5" fill="#eaddff" opacity=".9"/>
+    <rect x="798" y="224" width="80" height="8" rx="4" fill="#d0bcff" opacity=".55"/>
+    <rect x="1036" y="204" width="52" height="32" rx="16" fill="#6750a4"/>
+    <circle cx="1072" cy="220" r="12" fill="#eaddff"/>
+    <rect x="740" y="246" width="368" height="52" rx="24" fill="#30263d"/>
+    <circle cx="772" cy="272" r="13" fill="#6750a4"/>
+    <rect x="798" y="262" width="170" height="9" rx="4.5" fill="#eaddff" opacity=".9"/>
+    <rect x="798" y="278" width="110" height="8" rx="4" fill="#d0bcff" opacity=".55"/>
+    <path d="M748 336 H1100" stroke="#4a4458" stroke-width="4" stroke-linecap="round"/>
+    <path d="M748.0,336.0 L750.2,337.2 L752.4,338.3 L754.6,339.3 L756.8,340.3 L759.0,341.2 L761.2,341.9 L763.4,342.4 L765.6,342.8 L767.8,343.0 L770.0,343.0 L772.2,342.8 L774.4,342.4 L776.6,341.8 L778.8,341.1 L781.0,340.2 L783.2,339.3 L785.4,338.2 L787.6,337.1 L789.8,335.9 L792.0,334.7 L794.2,333.6 L796.4,332.6 L798.6,331.6 L800.8,330.8 L803.0,330.1 L805.2,329.5 L807.4,329.2 L809.6,329.0 L811.8,329.0 L814.0,329.3 L816.2,329.7 L818.4,330.2 L820.6,331.0 L822.8,331.9 L825.0,332.8 L827.2,333.9 L829.4,335.1 L831.6,336.2 L833.8,337.4 L836.0,338.5 L838.2,339.5 L840.4,340.5 L842.6,341.3 L844.8,342.0 L847.0,342.5 L849.2,342.8 L851.4,343.0 L853.6,342.9 L855.8,342.7 L858.0,342.3 L860.2,341.7 L862.4,340.9 L864.6,340.1 L866.8,339.1 L869.0,338.0 L871.2,336.8 L873.4,335.7 L875.6,334.5 L877.8,333.4 L880.0,332.4 L882.2,331.4 L884.4,330.6 L886.6,329.9 L888.8,329.5 L891.0,329.1 L893.2,329.0 L895.4,329.1 L897.6,329.3 L899.8,329.8 L902.0,330.4 L904.2,331.1 L906.4,332.0 L908.6,333.0 L910.8,334.1 L913.0,335.3 L915.2,336.4 L917.4,337.6 L919.6,338.7 L921.8,339.7 L924.0,340.7 L926.2,341.5 L928.4,342.1 L930.6,342.6 L932.8,342.9 L935.0,343.0 L937.2,342.9 L939.4,342.6 L941.6,342.2 L943.8,341.6 L946.0,340.8 L948.2,339.9 L950.4,338.9 L952.6,337.8 L954.8,336.6 L957.0,335.5 L959.2,334.3 L961.4,333.2 L963.6,332.2 L965.8,331.3 L968.0,330.5 L970.2,329.8 L972.4,329.4 L974.6,329.1 L976.8,329.0 L979.0,329.1 L981.2,329.4 L983.4,329.9 L985.6,330.5 L987.8,331.3 L990.0,332.2 L992.2,333.2 L994.4,334.3 L996.6,335.5 L998.8,336.7 L1001.0,337.8 L1003.2,338.9 L1005.4,339.9 L1007.6,340.8 L1009.8,341.6 L1012.0,342.2" fill="none" stroke="#d0bcff" stroke-width="4" stroke-linecap="round" transform="translate(0 0)"/>
+    <circle cx="1100" cy="336" r="3" fill="#d0bcff"/>
+  </g>
+</svg>
