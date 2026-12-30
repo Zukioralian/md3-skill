@@ -21,7 +21,7 @@ The skill applies to any stack with rounded rectangles, text, translucent overla
 npx skills add Zukioralian/material-design-3-skill --skill material-design-3
 ```
 
-Manual install: copy `skills/material-design-3/` into the skills directory of the agent in use. `.agents/skills/material-design-3/` applies to most agents, omp included.
+Manual install: copy `skills/material-design-3/` into the skills directory of the agent in use. `.agents/skills/material-design-3/` applies to most agents.
 
 ## Sources
 
