@@ -1,5 +1,5 @@
 ---
-name: material-design-3
+name: md3
 description: >-
   Use when designing, implementing, reviewing, migrating, or auditing a GUI in Material Design 3, MD3, Material You, or M3 Expressive, including components, themes, dynamic color, color roles, typography, shape, layout, navigation, motion, progress, loading indicators, and accessibility in any GUI stack.
   Derive the interface from primitives, or evaluate a ready-made component library against the same rules before using it.

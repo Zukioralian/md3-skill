@@ -1,5 +1,5 @@
 {
-    "description": "Trigger checks for the material-design-3 skill. Run each prompt several times and measure how often the skill activates. Targets: should-trigger at least 90 percent, should-not-trigger at least 95 percent. Near misses are listed separately because they are the informative failures.",
+    "description": "Trigger checks for the md3 skill. Run each prompt several times and measure how often the skill activates. Targets: should-trigger at least 90 percent, should-not-trigger at least 95 percent. Near misses are listed separately because they are the informative failures.",
     "near_miss_cases": [
         {
             "expected": "do_not_trigger",

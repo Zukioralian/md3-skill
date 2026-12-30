@@ -1,6 +1,6 @@
-# material-design-3-skill
+# md3-skill
 
-![material-design-3-skill](docs/images/banner.svg)
+![md3-skill](docs/images/banner.svg)
 
 An agent skill for building Material Design 3 interfaces from primitives in any stack. The skill contains no ready components and no screen templates. It defines color roles, scales, component anatomy, state rules, and an audit procedure. The interface is derived for the toolkit used by the target project.
 
@@ -20,10 +20,10 @@ The skill applies to any stack with rounded rectangles, text, translucent overla
 ## Install
 
 ```sh
-npx skills add Zukioralian/material-design-3-skill --skill material-design-3
+npx skills add Zukioralian/md3-skill --skill md3
 ```
 
-Manual install: copy `skills/material-design-3/` into the skills directory of the agent in use. `.agents/skills/material-design-3/` applies to most agents.
+Manual install: copy `skills/md3/` into the skills directory of the agent in use. `.agents/skills/md3/` applies to most agents.
 
 ## Sources
 

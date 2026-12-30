@@ -1,6 +1,6 @@
-# material-design-3-skill
+# md3-skill
 
-![material-design-3-skill](docs/images/banner.svg)
+![md3-skill](docs/images/banner.svg)
 
 Скилл для кодинг-агентов: построение интерфейсов Material Design 3 из примитивов в любом стеке. Готовых компонентов и шаблонов экранов в скилле нет. Скилл определяет роли цвета, шкалы, анатомию компонентов, правила состояний и процедуру аудита. Интерфейс выводится под тулкит целевого проекта.
 
@@ -20,10 +20,10 @@
 ## Установка
 
 ```sh
-npx skills add Zukioralian/material-design-3-skill --skill material-design-3
+npx skills add Zukioralian/md3-skill --skill md3
 ```
 
-Ручная установка: скопировать `skills/material-design-3/` в каталог скиллов используемого агента. Путь `.agents/skills/material-design-3/` подходит большинству агентов.
+Ручная установка: скопировать `skills/md3/` в каталог скиллов используемого агента. Путь `.agents/skills/md3/` подходит большинству агентов.
 
 ## Источники
 
