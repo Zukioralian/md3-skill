@@ -174,6 +174,39 @@
             "id": "choose-component-library",
             "prompt": "We need an MD3 app fast and do not want to build every component by hand, but we also do not want fake MD3. Candidates are Flutter, Material Web, MUI with an MD3 theme, Vuetify with its md3 blueprint, and QML with the built-in Material style. The app needs navigation, cards, search, a bottom sheet, a snackbar, dark theme, and a seed color change later. Judge each candidate, say what we would still have to build ourselves, and give a final recommendation with evidence.",
             "stack": "library selection, cross-platform and web"
+        },
+        {
+            "id": "scroll-field-camera",
+            "stack": "egui (Rust)",
+            "prompt": "Build a camera settings panel in egui following Material Design 3 Expressive from scratch: ISO, shutter speed, and aperture values the user adjusts in place, plus a typed fallback for exact values. No Material library exists for this stack; derive every component from primitives.",
+            "assertions": [
+                "Each value can be adjusted by scrolling and by typing, with a visible way to switch modes.",
+                "The active value is centered, larger, and snapped after every gesture; neighbors are cropped by the container edge.",
+                "Field widths follow the digit-count minimums and corner radius is at least 16dp.",
+                "Keyboard stepping, commit, and cancel all work, and the value with unit and range is announced."
+            ]
+        },
+        {
+            "id": "carousel-gallery",
+            "stack": "Slint",
+            "prompt": "Build a photo gallery header in Slint following Material Design 3 from scratch: a horizontally scrolling row of photos with one featured item, captions, and a way to reach every photo without sideways scrolling. No Material library exists for this stack; derive every component from primitives.",
+            "assertions": [
+                "A preview of the next item is visible, so the row reads as scrollable.",
+                "Items change width through keyline sizes while scrolling and snap one at a time.",
+                "Item corners are 28dp, gaps 8dp, container padding 16dp inline and 8dp block.",
+                "Arrow keys move between items, focus scrolls the item into place, and position is announced as n of m."
+            ]
+        },
+        {
+            "id": "date-time-form",
+            "stack": "Qt Widgets (C++)",
+            "prompt": "Build a booking form in Qt Widgets following Material Design 3 from scratch: a date, a start time, and an end time, each typeable and pickable, with validation errors shown next to the field that failed. No Material library exists for this stack; derive every component from primitives.",
+            "assertions": [
+                "Typed input stays available beside every picker, with the expected format shown before an error.",
+                "The calendar grid is one tab stop with arrow-key movement; today and selected day differ by more than color.",
+                "Related fields group with 2dp gaps, 16dp outer corners, and 4dp inner corners, three or fewer per group.",
+                "An error appears below its own field and pushes following content instead of covering it."
+            ]
         }
     ]
 }
