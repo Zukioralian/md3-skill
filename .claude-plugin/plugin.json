@@ -1,0 +1,13 @@
+{
+  "name": "md3",
+  "version": "0.2.0",
+  "description": "Material Design 3 skill for AI coding agents: derive interfaces from primitives in any stack",
+  "author": {
+    "name": "Zukioralian",
+    "url": "https://github.com/Zukioralian"
+  },
+  "homepage": "https://github.com/Zukioralian/md3-skill",
+  "repository": "https://github.com/Zukioralian/md3-skill",
+  "license": "MIT",
+  "keywords": ["material-design-3", "md3", "material-you", "m3-expressive", "design-system", "gui"]
+}
