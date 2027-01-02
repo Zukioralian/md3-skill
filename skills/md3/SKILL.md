@@ -1,13 +1,13 @@
 ---
 name: md3
 description: >-
-  Use when designing, implementing, reviewing, migrating, or auditing a GUI in Material Design 3, MD3, Material You, or M3 Expressive, including components, themes, dynamic color, color roles, typography, shape, layout, navigation, motion, progress, loading indicators, and accessibility in any GUI stack.
+  Use when designing, implementing, reviewing, migrating, or auditing a GUI in Material Design 3, MD3, Material You, or M3 Expressive, including components, themes, dynamic color, color roles, typography, shape, layout, navigation, motion, progress, loading indicators, scroll fields, date and time pickers, carousels, switches, sliders, and accessibility in any GUI stack.
   Derive the interface from primitives, or evaluate a ready-made component library against the same rules before using it.
   Do not use for general UI work with no MD3 intent, Material Design history, or library API questions that need no design decision.
   Platform-neutral: do not assume Android or Jetpack Compose unless the project uses them.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 Material Design 3
@@ -60,7 +60,7 @@ Decide layout with surfaces. Width changes structure, panes, navigation form, ma
 
 Phase 4: Derive color from roles
 
-Never choose a hex. Choose a role and say why. Primary is scarce: the main action and active states. Container roles carry quieter accents for selected areas, tonal actions, and FAB. secondary-container marks selected navigation and filters. Tertiary is a contrasting extra accent to spend rarely. Error means error or destruction, never decoration. Every fill pairs with its matching content role, usually the corresponding on-* role. The pair is designed to hold contrast, but custom seeds, state layers, images, and translucency can break it, so measure the real pair in the audit. Surface hierarchy comes from surface container roles, not random grays or shadows. Read references/color-roles.md before choosing colors.
+Never choose a hex. Choose a role and say why. Primary is scarce: the main action and active states. Container roles carry quieter accents for selected areas, tonal actions, and FAB. secondary-container marks selected navigation and filters. Tertiary is a contrasting extra accent to spend rarely. Error means error or destruction, never decoration. Every fill pairs with its matching content role, usually the corresponding on-* role. The pair is designed to hold contrast, but custom seeds, state layers, images, and translucency can break it, so measure the real pair in the audit. Surface hierarchy comes from surface container roles, not random grays or shadows. A scheme is generated from the seed by variant, tonal spot by default, content for brand fidelity, expressive only as a named style decision, never mixed by eye in HSL. Read references/color-roles.md before choosing colors.
 
 Phase 5: Derive typography, shape, and spacing
 
@@ -70,7 +70,7 @@ Phase 6: Assemble components from primitives
 
 Any component, including one no library has, decomposes into 12 layers: a hit target of at least 48×48dp even when the visible element is smaller, with a smaller target allowed only as a named pointer-first dense desktop deviation with keyboard access to the same actions; a container with surface role, shape, outline, elevation, and clipping; content such as text role, icon, image, or value; a state layer for hover, focus, pressed, and dragged; ripple or equivalent press feedback clipped by the container shape; a selection indicator beyond color alone; a focus indicator visible without a mouse; disabled treatment with weakened container and content and no feedback; error or supporting text that explains rather than only reddens; motion that explains change; semantics covering name, role, state, and keyboard behavior; and responsive behavior for narrow windows, long text, and font scaling.
 
-Size is derived, not remembered: content plus padding gives the container, and the container plus the 48dp minimum gives the target. Icons come from the real Material icon set on the 24dp grid, tinted by role; do not hand-draw familiar glyphs. A segmented list row is a tile: 2dp gaps, 24dp outer corners, 4dp inner corners, 16dp padding, 24dp icon, 16sp headline, and 16dp icon to text. Read references/component-derivation.md before building a component. A component taken from an evaluated library is held to the same 12 layers; the library assembling them correctly is the reason it passed, and any layer it skips is a gap to fill or a reason to reject.
+Size is derived, not remembered: content plus padding gives the container, and the container plus the 48dp minimum gives the target. Icons come from the real Material icon set on the 24dp grid, tinted by role; do not hand-draw familiar glyphs. A segmented list row is a tile: 2dp gaps, 24dp outer corners, 4dp inner corners, 16dp padding, 24dp icon, 16sp headline, and 16dp icon to text. Read references/component-derivation.md before building a component, and references/pickers-and-scroll-fields.md before building a scroll field, a date or time picker, or connected text fields. A component taken from an evaluated library is held to the same 12 layers; the library assembling them correctly is the reason it passed, and any layer it skips is a gap to fill or a reason to reject.
 
 Phase 7: Design the states
 
@@ -117,7 +117,9 @@ Read a reference when its phase arrives, not all at once.
 | `references/surfaces-and-elevation.md` | Deciding containment, cards, shadows, scrims |
 | `references/color-roles.md` | Choosing any color, theme, or dynamic color |
 | `references/typography-shape-spacing.md` | Choosing text sizes, radii, padding, gaps |
-| `references/component-derivation.md` | Building any component from primitives |
+| `references/component-derivation.md` | Building any component from primitives, switch, slider, and carousel anatomy |
+| `references/pickers-and-scroll-fields.md` | Scroll fields, date and time pickers, connected text fields |
+| `references/currency-and-versions.md` | Version baseline, replaced baseline variants, re-checking dated values |
 | `references/component-libraries.md` | Evaluating a ready-made component library before using it |
 | `references/states-and-motion.md` | Implementing hover, focus, pressed, ripple, animation |
 | `references/expressive-forms.md` | Loading, wavy progress, shape morphing, expressive shapes |
@@ -125,4 +127,4 @@ Read a reference when its phase arrives, not all at once.
 | `references/anti-patterns.md` | Diagnosing fake MD3 before or during the audit |
 | `references/audit.md` | Final check before declaring done |
 
-Checking scripts live in scripts/. They verify and never generate the interface. Run scripts/audit_tokens.py on changed source; scripts/audit_scales.py --mode baseline or --mode expressive, matching the chosen mode, when sizes were touched; and scripts/audit_contrast.py with a manifest of real light and dark role pairs. A script pass is evidence for one category, not a finished audit.
+Checking scripts live in scripts/. They verify and never generate the interface. Run scripts/audit_tokens.py on changed source; scripts/audit_scales.py --mode baseline or --mode expressive, matching the chosen mode, when sizes were touched; and scripts/audit_contrast.py with a manifest of real light and dark role pairs. When a scheme must be derived from a seed and the stack has no material-color-utilities, scripts/generate_scheme.py computes HCT palettes and role tones for tonal-spot, expressive, and neutral variants, and its manifest output feeds the contrast audit; generating a scheme is arithmetic, not interface generation, and the audit still decides. A script pass is evidence for one category, not a finished audit.
