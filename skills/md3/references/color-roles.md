@@ -27,6 +27,13 @@ Primary, secondary, and tertiary also have fixed variants: primary-fixed, primar
 
 Neutral roles build surfaces and are detailed in surfaces-and-elevation.md, but their names belong in mind while choosing color: surface, surface-dim, surface-bright, the five surface-container levels, on-surface, on-surface-variant, outline, outline-variant, inverse-surface, inverse-on-surface, inverse-primary, scrim, and shadow. Older background, on-background, and surface-variant still appear in existing code; new work uses the surface container set.
 
+Generating a scheme from a seed
+Never compute a palette by eye, in HSL, or by lightening and darkening hex values. HCT chroma is not HSL saturation, and hand-mixed tones break contrast in one theme or the other. Generate the scheme, then assign roles.
+
+Scheme variants differ in how palettes are derived from the seed. Tonal spot is the default: primary palette at seed hue with chroma 36, secondary chroma 16, tertiary hue rotated 60 degrees with chroma 24, neutral chroma 6, neutral variant chroma 8. It is calm and the seed hue survives. Content and fidelity keep the seed color itself in primary-container and suit brand colors and photo-derived themes where the exact source color must appear. Vibrant pushes primary chroma to the gamut maximum for loud consumer surfaces. Expressive detaches from the seed: primary hue rotates 240 degrees, secondary and tertiary rotate by piecewise tables, neutral shifts 15 degrees; the seed hue may not appear at all, which is the point and also the risk for brand work. Neutral drops chroma to 12, 8, 16, 2, and 2 for quiet professional surfaces. Monochrome is grey only. Rainbow and fruit salad spread hues widely for playful products. Error is always its own palette, hue 25, chroma 84, whatever the variant.
+
+Choose by job, in this order. Brand color must stay recognizable: content or fidelity, or tonal spot when a calmer reading of the brand hue is acceptable. No brand constraint and a work tool: tonal spot. Dense professional tool where color is data: neutral. Consumer product where color is character and the seed is a starting point, not a logo: expressive or vibrant, named in the style table so the rotation is a decision, not a surprise. Wallpaper or image seed: content. If the stack ships material-color-utilities or a platform dynamic color API, use it and name the variant and contrast level. Otherwise run scripts/generate_scheme.py with the seed; it computes HCT palettes and role tones for tonal-spot, expressive, and neutral with no dependencies, and its manifest output feeds scripts/audit_contrast.py directly. A scheme generated either way is then audited like any other: extreme seeds can push a pair under threshold, and the audit, not the generator, has the last word.
+
 Tone mapping
 
 The same four tones repeat across accent groups. Only the palette changes.
@@ -36,7 +43,29 @@ The same four tones repeat across accent groups. Only the palette changes.
 | base (`primary`) | Primary 40 | Primary 80 |
 | on base (`on-primary`) | Primary 100 | Primary 20 |
 | container (`primary-container`) | Primary 90 | Primary 30 |
-| on container (`on-primary-container`) | Primary 10 | Primary 90 |
+| on container (`on-primary-container`) | Primary 30 in the 2025 spec, 10 in the 2021 spec | Primary 90 |
+
+Spec versions move a few tones. The 2025 spec puts light on-container roles at tone 30 for more expressive container text, where 2021 used tone 10, and dark surface-container-lowest at tone 0 where 2021 used tone 4. Both pass contrast against their containers; they read differently. Name the spec a project follows in the style table and take every tone from that column. A scheme with 2021 on-container tones and 2025 surfaces is neither.
+
+Neutral tones build the surface ladder. Light surfaces sit near white and step darker as containment rises; dark surfaces sit near black and step lighter.
+
+| Role | Palette | Light tone | Dark tone |
+|---|---|---:|---:|
+| `surface-dim` | Neutral | 87 | 6 |
+| `surface` | Neutral | 98 | 6 |
+| `surface-bright` | Neutral | 98 | 24 |
+| `surface-container-lowest` | Neutral | 100 | 0 in 2025, 4 in 2021 |
+| `surface-container-low` | Neutral | 96 | 10 |
+| `surface-container` | Neutral | 94 | 12 |
+| `surface-container-high` | Neutral | 92 | 17 |
+| `surface-container-highest` | Neutral | 90 | 22 |
+| `on-surface` | Neutral | 10 | 90 |
+| `on-surface-variant` | Neutral variant | 30 | 80 |
+| `outline` | Neutral variant | 50 | 60 |
+| `outline-variant` | Neutral variant | 80 | 30 |
+| `inverse-surface` | Neutral | 20 | 90 |
+| `inverse-on-surface` | Neutral | 95 | 20 |
+| `inverse-primary` | Primary | 80 | 40 |
 
 A light container is a pale fill with dark text; in dark theme it becomes a dark fill with light text. The pair flips as a pair. Dark theme by inversion therefore fails: inverted pixels do not reproduce these assignments, and containers glow instead of receding.
 
