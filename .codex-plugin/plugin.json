@@ -1,0 +1,28 @@
+{
+  "name": "md3",
+  "version": "0.2.0",
+  "description": "Material Design 3 skill for AI coding agents: derive interfaces from primitives in any stack",
+  "author": {
+    "name": "Zukioralian",
+    "url": "https://github.com/Zukioralian"
+  },
+  "homepage": "https://github.com/Zukioralian/md3-skill",
+  "repository": "https://github.com/Zukioralian/md3-skill",
+  "license": "MIT",
+  "keywords": ["material-design-3", "md3", "material-you", "m3-expressive", "design-system", "gui"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Material Design 3",
+    "shortDescription": "Derive MD3 interfaces from primitives in any stack",
+    "longDescription": "Teaches an agent the Material Design 3 method: color roles and HCT scheme generation, type, shape, and spacing scales, component anatomy including scroll fields, pickers, carousels, switches, and sliders, states and motion, library evaluation, and an audit procedure. No ready components and no screen templates.",
+    "developerName": "Zukioralian",
+    "category": "Design",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://github.com/Zukioralian/md3-skill",
+    "defaultPrompt": [
+      "Build this screen in Material Design 3 from primitives",
+      "Audit this interface against Material Design 3",
+      "Generate an MD3 color scheme from this seed color"
+    ]
+  }
+}
